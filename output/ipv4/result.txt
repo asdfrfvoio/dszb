@@ -1,48 +1,42 @@
 🕘️更新时间,#genre#
-2026-12-03 20:12:34,http://124.165.188.116:7788/608807420
+2026-12-04 18:55:20,https://cdnbarinas.tvzamora.com/cctv/index.m3u8
 
 📺央视频道,#genre#
-CCTV-1,http://124.165.188.116:7788/608807420
-CCTV-2,http://124.165.188.116:7788/631780532
-CCTV-3,http://124.165.188.116:7788/624878271
-CCTV-4,http://124.165.188.116:7788/608807416
+CCTV-4,https://cdnbarinas.tvzamora.com/cctv/index.m3u8
 CCTV-5,http://173.208.234.146/live/cctv5.m3u8
-CCTV-5+,http://124.165.188.116:7788/641886773
-CCTV-6,http://124.165.188.116:7788/624878396
-CCTV-7,http://124.165.188.116:7788/673168121
-CCTV-8,http://124.165.188.116:7788/624878356
-CCTV-9,http://124.165.188.116:7788/673168140
-CCTV-10,http://124.165.188.116:7788/624878405
-CCTV-11,http://124.165.188.116:7788/667987558
-CCTV-12,http://124.165.188.116:7788/673168185
+CCTV-6,http://61.143.43.2:9901/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0
+CCTV-7,http://173.208.234.146/live/cctv7.m3u8
+CCTV-9,https://v4-51aa161c5d4755d1da25ba8c966e4be7.livehwc4.com/play.kankanlive.com/live/1698423397390920.m3u8?sub_m3u8=true&edge_slice=true&user_session_id=0f6d2ba38cea026927689fdb13adfdfa
+CCTV-10,https://cdn4.skygo.mn/live/disk1/CCTV-10/HLSv3-FTA/CCTV-10.m3u8
 CCTV-13,http://173.208.234.146/live/cctv13.m3u8
-CCTV-14,http://124.165.188.116:7788/624878440
-CCTV-15,http://124.165.188.116:7788/673168223
 CCTV-17,http://173.208.234.146/live/cctv17.m3u8
 CETV-1,https://h5cul1yar48um3t.wcetv.com/hls/wcetv318.m3u8
-CETV-2,http://106.59.3.189:55555/rtp/239.200.201.121:8780
-CETV-4,http://39.77.255.68:4002/rtp/239.253.254.116:8000
+CETV-2,https://my9.ltd/tv/migu/?pid=923287211
+CETV-4,https://my9.ltd/tv/migu/?pid=923287339
 
 📡卫视频道,#genre#
 广东卫视,http://124.165.188.116:7788/608831231
-浙江卫视,http://112.27.5.218:9901/tsfile/live/0124_1.m3u8?key=txiptv&playlive=1&authid=0
-湖南卫视,http://110.72.84.64:808/hls/1003/index.m3u8
 北京卫视,http://satellitepull.cnr.cn/live/wxbtv/playlist.m3u8
-湖北卫视,http://124.165.188.116:7788/947472496
-重庆卫视,http://124.165.188.116:7788/738910914
-东方卫视,http://124.165.188.116:7788/651632648
+黑龙江卫视,http://101.66.195.58:9901/tsfile/live/0143_1.m3u8?key=txiptv&playlive=0&authid=0
+重庆卫视,http://175.8.214.163:9002/tsfile/live/0142_1.m3u8?key=txiptv&playlive=1&authid=0
 东南卫视,http://192.151.150.154/live/dnwshd.m3u8
 甘肃卫视,http://198.204.228.26/live/gswshd.m3u8
 广西卫视,http://192.151.150.154/live/gxwshd.m3u8
 贵州卫视,http://sagrad.org:8181/3m1080p/gzws.m3u8
-海南卫视,http://114.254.36.150:8888/rtp/239.3.1.45:8304
-河北卫视,http://175.8.214.163:9002/tsfile/live/0117_1.m3u8?key=txiptv&playlive=1&authid=0
-江苏卫视,http://74.91.26.218:82/live/jswshd.m3u8
-江西卫视,http://sagrad.org:8181/3m1080p/jxws.m3u8
-辽宁卫视,http://sagrad.org:8181/3m1080p/lnws.m3u8
+海南卫视,http://124.165.188.116:7788/947472502
+河北卫视,http://124.165.188.116:7788/962042070
+河南卫视,http://124.165.188.116:7788/790187291
+吉林卫视,http://124.165.188.116:7788/947472500
+江苏卫视,http://124.165.188.116:7788/623899368
+江西卫视,http://124.165.188.116:7788/783847495
+辽宁卫视,http://124.165.188.116:7788/630291707
+宁夏卫视,http://124.165.188.116:7788/738910535
+青海卫视,http://124.165.188.116:7788/947472506
 山西卫视,http://sagrad.org:8181/3m1080p/sxws.m3u8
-四川卫视,http://39.77.255.68:4002/rtp/239.253.254.180:8000
+陕西卫视,http://124.165.188.116:7788/738910838
+四川卫视,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476917.m3u8
 深圳卫视,http://204.12.221.218:8181/3m1080p/szwshd.m3u8
+三沙卫视,http://124.165.188.116:7788/961023778
 天津卫视,http://192.151.150.154/live/tjwshd.m3u8
 西藏卫视,http://38.75.136.137:98/gslb/dsdqpub/xzws.m3u8?auth=testpub
 
@@ -55,9 +49,11 @@ CETV-4,http://39.77.255.68:4002/rtp/239.253.254.116:8000
 TVBS亚洲,http://38.64.72.148/hls/modn/list/4005/chunklist1.m3u8?
 中天新闻,rtmp://vip.huahong.pro/live/xingjiaoge-ztxw2
 星卫娱乐,http://61.162.52.6:8088/newlive/live/hls/60/live.m3u8
+纬来电影,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/477063.m3u8
+东森洋片,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476997.m3u8
 
 🎥咪咕直播,#genre#
 
 🏀体育频道,#genre#
 广东体育,http://167.88.62.43:64013/0.ts
-睛彩广场舞,http://111.196.134.194:20000/rtp/239.3.1.128:8001
+天津体育,http://168250.xyz:1111/rtp/239.5.1.3:5000
